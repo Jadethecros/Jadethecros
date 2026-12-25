@@ -2,7 +2,7 @@
 
 I'm a **Computer Engineering (B.Sc.)** student at the University of Augsburg and a student assistant / tutor at the Chair of Mechatronics. I focus on **hands-on prototyping, CAD, 3D printing, and embedded systems** — I love turning ideas into physical hardware and making mechanics, electronics, and software work together.
 
-- 🔭 **Currently working on:** TurtleBot 4 / ROS 2 migration (ISSE research module), Software Driverless at F1 Students / TH Augsburg (Formula Student) & an ESP-based rehab glove prototype
+- 🔭 **Currently working on:** TurtleBot 4 / ROS 2 migration (ISSE research module), Software Driverless at Stark Strom / TH Augsburg (Formula Student) & an ESP-based rehab glove prototype
 - 🌱 **Currently learning:** ROS 2, Linux (Ubuntu) & hardware-software integration
 - 🛠️ **Tools & Tech:** Fusion 360, Autodesk Inventor, PrusaSlicer (PETG/PLA/TPU), C, Python, Java, Arduino/ESP32, ROS 2, Linux
 
